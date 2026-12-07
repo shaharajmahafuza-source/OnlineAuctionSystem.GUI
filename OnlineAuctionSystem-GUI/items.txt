@@ -1,0 +1,5 @@
+101,Vintage Rolex Submariner Watch,5000,2026-12-09 21:00,SuperSeller
+102,Alienware Gaming Laptop (RTX 4090),2500,2026-12-11 21:00,TechStore
+103,Rare 19th Century Gold Coin,1200,2026-12-13 21:00,AntiqueShop
+104,Signed Lionel Messi Jersey,800,2026-12-15 21:00,SportsHub
+105,Sony Alpha A7 IV Camera,1800,2026-12-18 21:00,GadgetPro
