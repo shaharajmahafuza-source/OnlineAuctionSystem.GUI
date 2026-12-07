@@ -12,13 +12,13 @@ public class PaymentProcessor {
         System.out.println("Amount to be authorized: $" + amount);
 
         System.out.print("Enter 16-digit Card Number: ");
-        String cardNumber = scanner.nextLine();
+        String cardNumber = scanner.nextLine().trim();
 
         System.out.print("Enter Expiry Date (MM/YY): ");
-        String exp = scanner.nextLine();
+        String exp = scanner.nextLine().trim();
 
         System.out.print("Enter CVV (3 digits): ");
-        String cvv = scanner.nextLine();
+        String cvv = scanner.nextLine().trim();
 
         if (!cardNumber.matches("\\d{16}")) {
             System.out.println("Invalid card number! Please enter a 16-digit card number. Payment failed.");
