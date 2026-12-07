@@ -1626,6 +1626,21 @@ public class AuctionGUI extends JFrame {
                     error("Please fill in the card number, expiry date and CVV first.");
                     return;
                 }
+                String cardNo = cardF.getText().trim();
+                String expDate = expF.getText().trim();
+                String cvvNo = cvvF.getText().trim();
+                if (!cardNo.matches("\\d{16}")) {
+                    error("Invalid card number! Please enter a 16-digit card number.");
+                    return;
+                }
+                if (!expDate.matches("(0[1-9]|1[0-2])/\\d{2}")) {
+                    error("Invalid expiry date! Please use MM/YY format.");
+                    return;
+                }
+                if (!cvvNo.matches("\\d{3}")) {
+                    error("Invalid CVV! Please enter a 3-digit CVV.");
+                    return;
+                }
                 otp[0] = 1000 + new Random().nextInt(9000);
                 bankBox.setText("DEMO BANK MESSAGE — your OTP is:  " + otp[0]
                         + "   (no real SMS is sent)");
